@@ -85,12 +85,3 @@ Tenho experiência com:
 📧 **thalescantai@...** *(adicionar e-mail)*  
 💼 **LinkedIn** *(colocar link)*  
 🐙 **GitHub:** https://github.com/Thalescantai
-
----
-
-Se quiser, posso criar também:  
-🎨 Versão visual para imagem de capa do LinkedIn  
-🧩 Versão reduzida para BIO do LinkedIn  
-🌐 Template de portfólio completo em HTML/Rails
-
-Só pedir! 🚀
